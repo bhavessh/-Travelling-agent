@@ -1,2 +1,2 @@
-# nexus-consulting-sample
-Sample Project
+# nexus-consulting. 
+Ongoing AI Product Intelligence Platform
